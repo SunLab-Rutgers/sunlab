@@ -56,5 +56,15 @@ description: PHYS 155 mini project on studying photocatalysis with computational
         <div class="course-links"><a href="https://colab.research.google.com/drive/1o5wLpSqeSaMF47-J1Cl0wfp0W_2dADnU?usp=sharing">Google Colab notebook</a></div>
       </div>
     </article>
+    <article class="course-schedule-row">
+      <div>
+        <span>Nov. 30, 2026</span>
+        <h3>Band Structure Calculations</h3>
+      </div>
+      <div>
+        <span>Exercise</span>
+        <div class="course-links"><a href="https://colab.research.google.com/drive/1ufX5LLmuJaKbVCLD9gLSvyox0DicpGxa?usp=sharing">Google Colab notebook</a></div>
+      </div>
+    </article>
   </div>
 </section>
