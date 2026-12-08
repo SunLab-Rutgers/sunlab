@@ -1,6 +1,6 @@
 ---
-name: Laurence W. Giordano
-title: Laurence W. Giordano
+name: Laurence Giordano
+title: Laurence Giordano
 role: Graduate Student
 category: graduate
 date: 2025-07-02

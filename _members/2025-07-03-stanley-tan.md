@@ -1,6 +1,6 @@
 ---
-name: Y. Stanley Tan
-title: Y. Stanley Tan
+name: Stanley Tan
+title: Stanley Tan
 role: Graduate Student
 category: graduate
 date: 2025-07-03
