@@ -33,6 +33,8 @@ nav:
         url: /people/#visiting-scholars
   - title: Publications
     url: /publications/
+  - title: Software
+    url: /software/
   - title: Teaching
     url: /teaching/
     children:
